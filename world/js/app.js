@@ -21,7 +21,7 @@ const topState = (f, w) => { const s = f.visits.filter(v => v.start).map(state);
 
 function render() {
   document.title = t('title'); $('#h1').textContent = t('title');
-  $('#lang').textContent = t('lang');
+  $('#lang').textContent = t('lang'); if ($('#admin')) { $('#admin span').textContent = t('panel'); $('#admin b').textContent = t('soon') || ''; }
   for (const [id, k] of [['zin', 'zin'], ['zout', 'zout'], ['zall', 'all']]) { $('#' + id).ariaLabel = t(k); $('#' + id).title = t(k); }
   if (!data) return;
   const stops = stopsOf(data), w = where(stops);

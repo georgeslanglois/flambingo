@@ -1,6 +1,6 @@
 const T = {
   en: {
-    title: 'Where in the world is Mr Flambingo?', panel: 'Panel', back: 'Back to the map', lang: 'Português', zin: 'Zoom in', zout: 'Zoom out', all: 'See everything', close: 'Close',
+    title: 'Where in the world is Mr Flambingo?', panel: 'Admin Panel', soon: 'Soon', back: 'Back to the map', lang: 'Português', zin: 'Zoom in', zout: 'Zoom out', all: 'See everything', close: 'Close',
     now: 'Right now at', nextAt: 'Next festival', lastAt: 'Last seen at', off: 'Off the radar', offSub: 'Location unknown. Follow the wet people.', nothing: 'The journey starts soon',
     day: (a, b) => `Day ${a} of ${b}`, inDays: n => n === 1 ? 'Tomorrow' : `In ${n} days`, been: 'Been', planned: 'Planned', live: 'Now', stops: 'The journey, stop by stop',
     noPhotos: 'No photos yet.', photos: 'Photos', posts: 'On Instagram', open: 'Open on Instagram', site: 'Festival website', editions: 'Editions', spray: 'Spray some water', here: 'Mr Flambingo is here',
@@ -8,7 +8,7 @@ const T = {
     oceans: ['Atlantic Ocean', 'Pacific Ocean', 'Indian Ocean', 'Southern Ocean', 'Arctic Ocean'],
   },
   pt: {
-    title: 'Onde no mundo está Mr Flambingo?', panel: 'Painel', back: 'Voltar ao mapa', lang: 'English', zin: 'Aproximar', zout: 'Afastar', all: 'Ver tudo', close: 'Fechar',
+    title: 'Onde no mundo está Mr Flambingo?', panel: 'Painel Admin', soon: 'Em breve', back: 'Voltar ao mapa', lang: 'English', zin: 'Aproximar', zout: 'Afastar', all: 'Ver tudo', close: 'Fechar',
     now: 'Agora em', nextAt: 'Próximo festival', lastAt: 'Visto por último em', off: 'Fora do radar', offSub: 'Local desconhecido. Siga as pessoas molhadas.', nothing: 'A jornada começa em breve',
     day: (a, b) => `Dia ${a} de ${b}`, inDays: n => n === 1 ? 'Amanhã' : `Em ${n} dias`, been: 'Já foi', planned: 'Planejado', live: 'Agora', stops: 'A jornada, parada por parada',
     noPhotos: 'Ainda não há fotos.', photos: 'Fotos', posts: 'No Instagram', open: 'Abrir no Instagram', site: 'Site do festival', editions: 'Edições', spray: 'Borrifar água', here: 'Mr Flambingo está aqui',
